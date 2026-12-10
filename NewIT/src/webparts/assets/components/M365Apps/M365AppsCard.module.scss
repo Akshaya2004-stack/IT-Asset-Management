@@ -1,0 +1,156 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.cardContainer {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.m365GridIcon {
+  display: grid;
+  grid-template-columns: repeat(2, 6px);
+  grid-template-rows: repeat(2, 6px);
+  gap: 2px;
+
+  .dot1 { background-color: #f25022; border-radius: 1px; }
+  .dot2 { background-color: #7fba00; border-radius: 1px; }
+  .dot3 { background-color: #00a4ef; border-radius: 1px; }
+  .dot4 { background-color: #ffb900; border-radius: 1px; }
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0;
+}
+
+.seeAllBtn {
+  background: transparent;
+  border: none;
+  color: #0078d4;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f3f2f1;
+    text-decoration: underline;
+  }
+}
+
+.appsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  flex-grow: 1;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.appTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 4px;
+  min-width: 0;
+  background-color: #faf9f8;
+  border: 1px solid #f3f2f1;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #323130;
+  transition: all 0.18s ease;
+
+  &:hover {
+    background-color: #ffffff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    border-color: #0078d4;
+    transform: translateY(-2px);
+
+    .appName {
+      color: #0078d4;
+    }
+  }
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 6px;
+}
+
+.appIcon {
+  font-size: 24px;
+}
+
+.appName {
+  font-size: 12px;
+  font-weight: 600;
+  color: #323130;
+  text-align: center;
+}
+
+.bottomRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.moreAppsBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f3f2f1;
+  color: #0078d4;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 16px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background-color: #e5f1fb;
+    color: #004578;
+  }
+}
+
+.moreIcon {
+  font-size: 10px;
+}
+

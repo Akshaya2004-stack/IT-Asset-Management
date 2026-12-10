@@ -1,0 +1,207 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.cardContainer {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerIcon {
+  font-size: 16px;
+  color: #0078d4;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0;
+}
+
+.seeAllBtn {
+  background: transparent;
+  border: none;
+  color: #0078d4;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f3f2f1;
+    text-decoration: underline;
+  }
+}
+
+.treeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  padding: 8px 4px;
+}
+
+.rootLevel {
+  display: flex;
+  justify-content: center;
+}
+
+.personNode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f8fafd;
+  border: 1.5px solid #c7e0f4;
+  border-radius: 24px;
+  padding: 6px 16px 6px 6px;
+  box-shadow: 0 2px 6px rgba(0, 120, 212, 0.1);
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: #0078d4;
+    transform: translateY(-1px);
+  }
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0078d4;
+}
+
+.personInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.personName {
+  font-size: 12px;
+  font-weight: 700;
+  color: #201f1e;
+}
+
+.personRole {
+  font-size: 10px;
+  font-weight: 600;
+  color: #0078d4;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.treeLines {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 75%;
+}
+
+.verticalStem {
+  width: 2px;
+  height: 14px;
+  background-color: #b3d6fc;
+}
+
+.horizontalBar {
+  width: 100%;
+  height: 2px;
+  background-color: #b3d6fc;
+}
+
+.subordinatesLevel {
+  display: flex;
+  justify-content: space-around;
+  width: 95%;
+  gap: 8px;
+}
+
+.subCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.subStem {
+  width: 2px;
+  height: 12px;
+  background-color: #b3d6fc;
+}
+
+.subPersonNode {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 6px;
+  background-color: #f8fafd;
+  border: 1px solid #e1dfdd;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: #0078d4;
+    background-color: #e5f1fb;
+    transform: translateY(-2px);
+  }
+}
+
+.subAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 4px;
+  border: 1.5px solid #0078d4;
+}
+
+.subName {
+  font-size: 11px;
+  font-weight: 700;
+  color: #201f1e;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 75px;
+}
+
+.subRole {
+  font-size: 9px;
+  font-weight: 600;
+  color: #605e5c;
+  text-align: center;
+}
+

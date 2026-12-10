@@ -1,0 +1,148 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.cardContainer {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerIcon {
+  font-size: 16px;
+  color: #0078d4;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0;
+}
+
+.seeAllBtn {
+  background: transparent;
+  border: none;
+  color: #0078d4;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f3f2f1;
+    text-decoration: underline;
+  }
+}
+
+.tasksList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-grow: 1;
+}
+
+.taskItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  background-color: #faf9f8;
+  border-radius: 8px;
+  cursor: pointer;
+  min-width: 0;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background-color: #f3f2f1;
+  }
+
+  &.completed {
+    opacity: 0.6;
+
+    .taskTitle {
+      text-decoration: line-through;
+      color: #8a8886;
+    }
+  }
+}
+
+.checkboxCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.emptyCircle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid #8a8886;
+  transition: border-color 0.15s;
+
+  &:hover {
+    border-color: #0078d4;
+  }
+}
+
+.checkIconFilled {
+  font-size: 18px;
+  color: #107c41;
+}
+
+.taskTitle {
+  font-size: 13px;
+  font-weight: 500;
+  color: #323130;
+  flex-grow: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dueBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #605e5c;
+  background-color: #f3f2f1;
+  padding: 3px 8px;
+  border-radius: 12px;
+  white-space: nowrap;
+
+  &.dueToday {
+    background-color: #fde7e9;
+    color: #a80000;
+  }
+}
+

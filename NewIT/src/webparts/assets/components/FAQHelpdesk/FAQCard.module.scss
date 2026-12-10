@@ -1,0 +1,183 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.cardContainer {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerIcon {
+  font-size: 16px;
+  color: #0078d4;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0;
+}
+
+.seeAllBtn {
+  background: transparent;
+  border: none;
+  color: #0078d4;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f3f2f1;
+    text-decoration: underline;
+  }
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.faqItem {
+  border-bottom: 1px solid #f3f2f1;
+  padding-bottom: 6px;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.questionBtn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  border: none;
+  padding: 8px 4px;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f8fafd;
+
+    .questionText {
+      color: #0078d4;
+    }
+  }
+}
+
+.questionText {
+  font-size: 12px;
+  font-weight: 600;
+  color: #323130;
+  line-height: 1.3;
+}
+
+.chevronIcon {
+  font-size: 11px;
+  color: #8a8886;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.answerBox {
+  padding: 4px 6px 8px 6px;
+  font-size: 11px;
+  color: #605e5c;
+  line-height: 1.4;
+
+  p {
+    margin: 0;
+  }
+}
+
+.helpdeskBanner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #e5f1fb;
+  border: 1px solid #c7e0f4;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 12px;
+}
+
+.helpIconCircle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #0078d4;
+}
+
+.headsetIcon {
+  font-size: 14px;
+}
+
+.helpTextGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.needHelp {
+  font-size: 11px;
+  font-weight: 700;
+  color: #004578;
+}
+
+.helpdeskLink {
+  font-size: 11px;
+  color: #0078d4;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.miniChevron {
+  font-size: 9px;
+}
+

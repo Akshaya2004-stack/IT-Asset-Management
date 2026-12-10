@@ -1,0 +1,557 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.dedicatedViewContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.breadcrumbBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid #edebe9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: #0078d4;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #e5f1fb;
+  }
+}
+
+.backIcon {
+  font-size: 12px;
+}
+
+.crumbSeparator {
+  color: #a19f9d;
+  font-size: 14px;
+}
+
+.currentCrumb {
+  font-size: 13px;
+  font-weight: 600;
+  color: #323130;
+}
+
+.sectionWrapper {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid #edebe9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #f3f2f1;
+  padding-bottom: 16px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.viewTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0 0 4px 0;
+}
+
+.viewSubtitle {
+  font-size: 13px;
+  color: #605e5c;
+  margin: 0;
+}
+
+.filterBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f3f2f1;
+  padding: 6px 14px;
+  border-radius: 20px;
+  width: 240px;
+
+  &:focus-within {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 1.5px #0078d4;
+  }
+}
+
+.headerActionGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.createBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #0078d4;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #106ebe;
+    color: #ffffff;
+  }
+}
+
+.permBadge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background-color: #f3f2f1;
+  color: #605e5c;
+}
+
+.filterInput {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 13px;
+  width: 100%;
+}
+
+// News Grid
+.newsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.newsFullCard {
+  border: 1px solid #edebe9;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #faf9f8;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.newsCardImg {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.newsCardBody {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.newsBadge {
+  align-self: flex-start;
+  background-color: #e5f1fb;
+  color: #0078d4;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.newsCardHeading {
+  font-size: 15px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.newsCardSummary {
+  font-size: 12px;
+  color: #605e5c;
+  line-height: 1.4;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.newsCardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f3f2f1;
+  padding-top: 10px;
+  margin-top: 6px;
+}
+
+.newsDate {
+  font-size: 11px;
+  color: #8a8886;
+}
+
+.newsStats {
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  color: #8a8886;
+}
+
+// Tasks List
+.tasksFullList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.taskRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border: 1px solid #edebe9;
+  border-radius: 8px;
+  background-color: #faf9f8;
+  cursor: pointer;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f3f2f1;
+  }
+
+  &.taskDone {
+    opacity: 0.6;
+    .taskTitleText {
+      text-decoration: line-through;
+    }
+  }
+}
+
+.checkboxArea {
+  font-size: 20px;
+}
+
+.checkDone {
+  color: #107c41;
+}
+
+.checkPending {
+  color: #8a8886;
+}
+
+.taskTextGroup {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.taskTitleText {
+  font-size: 14px;
+  font-weight: 600;
+  color: #201f1e;
+}
+
+.taskDueDate {
+  font-size: 11px;
+  color: #8a8886;
+}
+
+.taskBadge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background-color: #f3f2f1;
+  color: #605e5c;
+
+  &.badgeUrgent {
+    background-color: #fde7e9;
+    color: #a80000;
+  }
+}
+
+// Events Grid
+.eventsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.eventFullCard {
+  display: flex;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #edebe9;
+  border-radius: 8px;
+  background-color: #faf9f8;
+  align-items: center;
+}
+
+.eventDateBanner {
+  width: 56px;
+  height: 64px;
+  background-color: #e5f1fb;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid #b3d6fc;
+}
+
+.evMonth { font-size: 11px; font-weight: 700; color: #0078d4; }
+.evDay { font-size: 20px; font-weight: 800; color: #004578; }
+.evDayName { font-size: 10px; color: #605e5c; }
+
+.eventFullDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-grow: 1;
+}
+
+.evTitle { font-size: 14px; font-weight: 700; color: #201f1e; margin: 0; }
+.evTime, .evLoc { font-size: 11px; color: #605e5c; margin: 0; display: flex; align-items: center; gap: 4px; }
+.evJoinBtn { font-size: 11px; font-weight: 600; color: #0078d4; margin-top: 4px; text-decoration: none; &:hover { text-decoration: underline; } }
+.evImage { width: 64px; height: 64px; border-radius: 6px; object-fit: cover; }
+
+// Doc Libs Grid
+.docLibsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.docLibCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #edebe9;
+  border-radius: 8px;
+  background-color: #faf9f8;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background-color: #e5f1fb;
+    border-color: #b3d6fc;
+    transform: translateY(-2px);
+  }
+}
+
+.docLibIconBox {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.docLibInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-grow: 1;
+}
+
+.bigFolder { font-size: 36px; color: #ffb900; }
+.docLibHeading { font-size: 14px; font-weight: 700; margin: 0; color: #201f1e; }
+.docLibTime { font-size: 11px; color: #8a8886; }
+.docLibAction { font-size: 11px; font-weight: 600; color: #0078d4; margin-top: 4px; }
+
+// Org Hierarchy
+.orgFullTree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.orgLeaderCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 30px;
+  background-color: #f8fafd;
+  border: 2px solid #0078d4;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 120, 212, 0.15);
+}
+
+.orgAvatarBig { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 3px solid #0078d4; margin-bottom: 8px; }
+.orgNameBig { font-size: 16px; font-weight: 700; color: #201f1e; margin: 0; }
+.orgRoleBig { font-size: 12px; font-weight: 600; color: #0078d4; text-transform: uppercase; margin-top: 2px; }
+
+.orgConnectTree {
+  width: 2px;
+  height: 30px;
+  background-color: #b3d6fc;
+}
+
+.orgReportsRow {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.orgSubCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: #faf9f8;
+  border: 1px solid #c7e0f4;
+  border-radius: 12px;
+  min-width: 140px;
+}
+
+.orgAvatarSmall { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #0078d4; margin-bottom: 6px; }
+.orgNameSmall { font-size: 13px; font-weight: 700; color: #201f1e; margin: 0; }
+.orgRoleSmall { font-size: 11px; color: #605e5c; margin-top: 2px; }
+
+// FAQs Accordion
+.catChipsRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.catChip {
+  background-color: #f3f2f1;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: #323130;
+  padding: 6px 14px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background-color: #edebe9;
+  }
+
+  &.catActive {
+    background-color: #0078d4;
+    color: #ffffff;
+  }
+}
+
+.faqsAccordionList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faqAccordionItem {
+  border: 1px solid #edebe9;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #faf9f8;
+}
+
+.faqAccordHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+
+  &:hover {
+    background-color: #f3f2f1;
+  }
+}
+
+.faqAccordQ {
+  font-size: 13px;
+  font-weight: 700;
+  color: #201f1e;
+}
+
+.faqAccordBody {
+  padding: 0 16px 14px 16px;
+  font-size: 12px;
+  color: #605e5c;
+  line-height: 1.5;
+
+  p { margin: 0; }
+}
+
+// Generic Info Card
+.genericInfoCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  gap: 10px;
+
+  h3 { margin: 0; font-size: 18px; color: #201f1e; }
+  p { margin: 0; font-size: 13px; color: #605e5c; max-width: 420px; }
+}
+
+.genericBigIcon {
+  font-size: 48px;
+  color: #0078d4;
+  margin-bottom: 6px;
+}
+
+.primaryActionBtn {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #0078d4;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #106ebe;
+  }
+}

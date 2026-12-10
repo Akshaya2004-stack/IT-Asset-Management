@@ -1,0 +1,241 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.heroBanner {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  background-size: cover;
+  background-position: center 35%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  margin-bottom: 20px;
+  transition: background-image 0.4s ease-in-out;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(14, 38, 77, 0.88) 0%,
+    rgba(14, 38, 77, 0.65) 45%,
+    rgba(14, 38, 77, 0.3) 100%
+  );
+  z-index: 1;
+}
+
+.contentContainer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 34px;
+  gap: 24px;
+  flex-wrap: wrap;
+
+  @media (max-width: 900px) {
+    padding: 22px 20px;
+    gap: 18px;
+  }
+}
+
+.leftContent {
+  max-width: 620px;
+  color: #ffffff;
+}
+
+.welcomeTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.4px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  color: #f3f2f1;
+  margin: 0 0 20px 0;
+  opacity: 0.95;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #0078d4;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 20px;
+  border-radius: 24px;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f3f2f1;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.25);
+  }
+}
+
+.ctaIcon {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.carouselNav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.carouselArrow {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #ffffff;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.15s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+}
+
+.dotsGroup {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &.activeDot {
+    width: 22px;
+    border-radius: 4px;
+    background: #ffffff;
+  }
+}
+
+// Right Floating Weather & Clock Widget
+.weatherClockCard {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 12px;
+  padding: 18px 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  min-width: 220px;
+  color: #201f1e;
+  flex-shrink: 0;
+}
+
+.clockHeader {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.dateLabel {
+  font-size: 11px;
+  font-weight: 500;
+  color: #605e5c;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.digitalClock {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1b1a19;
+  letter-spacing: -0.5px;
+  margin-top: 2px;
+}
+
+.weatherRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.weatherIconBox {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff4ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sunIcon {
+  font-size: 24px;
+  color: #ffb900;
+}
+
+.weatherDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.tempCondition {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.temperature {
+  font-size: 18px;
+  font-weight: 700;
+  color: #201f1e;
+}
+
+.condition {
+  font-size: 13px;
+  font-weight: 600;
+  color: #605e5c;
+}
+
+.location {
+  font-size: 12px;
+  color: #605e5c;
+  margin-top: 1px;
+}
+
+.forecastLink {
+  font-size: 11px;
+  font-weight: 600;
+  color: #0078d4;
+  text-decoration: none;
+  margin-top: 3px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+

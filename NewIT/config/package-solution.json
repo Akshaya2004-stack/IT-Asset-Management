@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "corporate-intranet-homepage-solution",
+    "id": "0816cb05-9bbf-4a51-ae58-55f057d4df97",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Contoso Intranet Team",
+      "websiteUrl": "https://contoso.sharepoint.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Corporate Intranet Homepage SPFx Solution"
+      },
+      "longDescription": {
+        "default": "Enterprise Corporate Intranet Homepage built with SPFx, React, Fluent UI and TypeScript, featuring full SharePoint and Microsoft 365 integration."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Corporate Intranet Homepage Feature",
+        "description": "Activates the Corporate Intranet Homepage components.",
+        "id": "b5736020-ff42-4a98-926b-7a57790955ed",
+        "version": "1.0.0.0"
+      }
+    ],
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.ReadBasic.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "People.Read"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/corporate-intranet-homepage.sppkg"
+  }
+}

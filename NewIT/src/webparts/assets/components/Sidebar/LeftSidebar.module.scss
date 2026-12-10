@@ -1,0 +1,88 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.leftSidebar {
+  width: 72px;
+  background-color: #ffffff;
+  border-right: 1px solid #edebe9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 20px 0;
+  box-shadow: 1px 0 3px rgba(0, 0, 0, 0.02);
+  flex-shrink: 0;
+}
+
+.navStack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  align-items: center;
+}
+
+.sideBtn {
+  background: transparent;
+  border: none;
+  width: 58px;
+  height: 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #605e5c;
+  transition: all 0.15s ease;
+  padding: 4px;
+
+  &:hover {
+    background-color: #f3f2f1;
+    color: #0078d4;
+
+    .icon {
+      color: #0078d4;
+    }
+  }
+
+  &.active {
+    background-color: #e5f1fb;
+    color: #0078d4;
+    font-weight: 600;
+
+    .icon {
+      color: #0078d4;
+    }
+  }
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+}
+
+.icon {
+  font-size: 18px;
+  color: #605e5c;
+  transition: color 0.15s ease;
+}
+
+.label {
+  font-size: 10px;
+  line-height: 1.1;
+  text-align: center;
+  letter-spacing: -0.1px;
+}
+
+.bottomSection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #f3f2f1;
+}
+

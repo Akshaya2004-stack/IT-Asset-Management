@@ -1,0 +1,152 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.cardContainer {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerIcon {
+  font-size: 16px;
+  color: #0078d4;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #201f1e;
+  margin: 0;
+}
+
+.seeAllBtn {
+  background: transparent;
+  border: none;
+  color: #0078d4;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: #f3f2f1;
+    text-decoration: underline;
+  }
+}
+
+.linksGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.linkTile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background-color: #f8fafd;
+  border: 1px solid #e8f0fe;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #323130;
+  min-width: 0;
+  box-sizing: border-box;
+  transition: all 0.18s ease;
+
+  &:hover {
+    background-color: #e5f1fb;
+    border-color: #b3d6fc;
+    transform: translateY(-1px);
+
+    .linkTitle {
+      color: #0078d4;
+    }
+
+    .iconContainer {
+      background-color: #0078d4;
+      color: #ffffff;
+    }
+  }
+}
+
+.iconContainer {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: #e5f1fb;
+  color: #0078d4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.18s ease;
+}
+
+.linkIcon {
+  font-size: 15px;
+}
+
+.linkTitle {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: -0.1px;
+  min-width: 0;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 10px;
+  text-align: center;
+  color: #8a8886;
+
+  .emptyIcon {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: #c8c6c4;
+  }
+
+  p {
+    font-size: 12px;
+    margin: 0;
+  }
+}
+
